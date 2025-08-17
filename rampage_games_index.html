@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rampage Games</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e6f0ff;
+    color: #003366;
+  }
+  header {
+    background-color: #0047b3;
+    padding: 20px;
+    text-align: center;
+    color: white;
+  }
+  nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+  }
+  .hero {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  .hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+  }
+  .games, .blog, .about, .contact {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+  }
+  h2 {
+    color: #0047b3;
+    margin-bottom: 20px;
+  }
+  .game-list, .blog-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .game, .blog-post {
+    background-color: #cce0ff;
+    padding: 20px;
+    flex: 1 1 calc(33% - 40px);
+    box-sizing: border-box;
+    border-radius: 10px;
+  }
+  footer {
+    background-color: #0047b3;
+    color: white;
+    text-align: center;
+    padding: 20px;
+  }
+  @media(max-width: 768px) {
+    .game, .blog-post {
+      flex: 1 1 100%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Rampage Games</h1>
+  <nav>
+    <a href="#games">Games</a>
+    <a href="#blog">Blog</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Welcome to Rampage Games!</h1>
+  <p>Your home for the latest and greatest Roblox games.</p>
+</section>
+
+<section class="games" id="games">
+  <h2>Our Games</h2>
+  <div class="game-list">
+    <div class="game">
+      <h3>Game 1</h3>
+      <p>Description of Game 1.</p>
+    </div>
+    <div class="game">
+      <h3>Game 2</h3>
+      <p>Description of Game 2.</p>
+    </div>
+    <div class="game">
+      <h3>Game 3</h3>
+      <p>Description of Game 3.</p>
+    </div>
+  </div>
+</section>
+
+<section class="blog" id="blog">
+  <h2>Latest News</h2>
+  <div class="blog-list">
+    <div class="blog-post">
+      <h3>Blog Post 1</h3>
+      <p>Summary of blog post 1.</p>
+    </div>
+    <div class="blog-post">
+      <h3>Blog Post 2</h3>
+      <p>Summary of blog post 2.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>About Rampage Games</h2>
+  <p>Rampage Games is a Roblox game studio focused on creating fun, exciting, and innovative games for all players.</p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: contact@rampagegames.com</p>
+  <p>Discord: RampageGames#1234</p>
+</section>
+
+<footer>
+  <p>&copy; 2025 Rampage Games. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
